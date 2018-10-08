@@ -38,4 +38,4 @@ Bonus: Notifications
 - Users can make a public channel private or a private channel public by dragging the channel to either the "private" or "public" locations (time-permitting)
 ## 8. CSS (18/10/2018, 1 day)
 - A day dedicated to parsing out remaining CSS issues
-## 8. Production README (19/10/2018, 0.5 days)
+## 9. Production README (19/10/2018, 0.5 days)
