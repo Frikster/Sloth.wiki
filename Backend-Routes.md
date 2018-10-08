@@ -19,3 +19,5 @@
 - `POST /api/messages` - creates a message
 - `PATCH /api/messages/:id` - edit a message
 - `DELETE /api/messages/:id` - remove a message
+
+(I'm unsure whether it's better for message routes to be nested under channel routes? It can be done without nesting or maybe I'm thinking in Rails and not in React)
