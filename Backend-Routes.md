@@ -14,8 +14,6 @@
 - `PATCH /api/channels/:id` - edit a channel
 - `DELETE /api/channels/:id` - remove a channel
 ### `messages`
-- `GET /api/messages` - returns relevant messages (filtered by data/params)
-- `GET /api/messages/:id` - returns message
 - `POST /api/messages` - creates a message
 - `PATCH /api/messages/:id` - edit a message
 - `DELETE /api/messages/:id` - remove a message
