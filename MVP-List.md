@@ -24,15 +24,15 @@ Bonus: Notifications
 - Users can view a channel and its previous activity
 - Logged in users can see a pre-populated list of private channels for each other user
 - Logged in users can add text to a channel (private or public)
-## 4. Live chat (14/10/2018, 1 days)
+## 4. Live chat (14/10/2018, 2 days)
 - Text posted to channels is updated in real-time to other users
-## 5. Multi-person DM (15/10/2018, 1 day)
+## 5. Multi-person DM (16/10/2018, 1 day)
 - Users can create channels - public or private - and assign only particular other users to it
 - Users not assigned to private channels cannot access these channels
 - Users not assigned to public channels 
-## 6. (Bonus) Images via AWS (16/10/2018, 1 day)
+## 6. (Bonus) Images via AWS (17/10/2018, 1 day)
 - Users can upload images to a channel
-## 7. (Bonus) Channel Merging (17/10/2018, 2 days)
+## 7. (Bonus) Channel Merging (18/10/2018, 1 day)
 - Users can merge channels into a new private/public channel that has the contents and users of both channels ordered by their original datestamps
 - Merging can be accomplished by dragging one channel on top of another
 - Users can make a public channel private or a private channel public by dragging the channel to either the "private" or "public" locations (time-permitting)
