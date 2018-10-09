@@ -32,10 +32,8 @@ Bonus: Notifications
 - Users not assigned to public channels 
 ## 6. (Bonus) Images via AWS (16/10/2018, 1 day)
 - Users can upload images to a channel
-## 7. (Bonus) Channel Merging (17/10/2018, 1 day)
+## 7. (Bonus) Channel Merging (17/10/2018, 2 days)
 - Users can merge channels into a new private/public channel that has the contents and users of both channels ordered by their original datestamps
 - Merging can be accomplished by dragging one channel on top of another
 - Users can make a public channel private or a private channel public by dragging the channel to either the "private" or "public" locations (time-permitting)
-## 8. CSS (18/10/2018, 1 day)
-- A day dedicated to parsing out remaining CSS issues
 ## 9. Production README (19/10/2018, 0.5 days)
