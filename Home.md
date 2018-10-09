@@ -1,1 +1,1 @@
-Welcome to the AppAcademy_FullStack wiki!
+Welcome to the AppAcademy_FullStack wiki! [Live Demo](https://frikster.github.io/)
