@@ -30,9 +30,9 @@ Bonus: Notifications
 - Users can create channels - public or private - and assign only particular other users to it
 - Users not assigned to private channels cannot access these channels
 - Users not assigned to public channels 
-## 6. Images via AWS (16/10/2018, 1 day)
+## 6. (Bonus) Images via AWS (16/10/2018, 1 day)
 - Users can upload images to a channel
-## 7. Channel Merging (17/10/2018, 1 day)
+## 7. (Bonus) Channel Merging (17/10/2018, 1 day)
 - Users can merge channels into a new private/public channel that has the contents and users of both channels ordered by their original datestamps
 - Merging can be accomplished by dragging one channel on top of another
 - Users can make a public channel private or a private channel public by dragging the channel to either the "private" or "public" locations (time-permitting)
