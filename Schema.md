@@ -29,7 +29,7 @@
 |---|---|---|
 | `id`  |  integer | not null, primary key  |   
 | `author_id`  |  integer | not null, indexed, foreign key  |  
-| `name`  |  string | not null, indexed  | 
+| `name`  |  string | not null  | 
 | `direct_message_channel`  |  boolean | includes {true, false}  |  
 | `created_at`  |datetime   | not null  |  
 | `updated_at`  |  datetime |  not null | 
