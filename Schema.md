@@ -2,7 +2,7 @@
 | `column name`  | `data type`  | `details`  | 
 |---|---|---|
 | `id`  |  integer | not null, primary key  |  
-| `username`  |  string | not null, indexed  |   
+| `username`  |  string | allow null  |   
 | `email`  | string  | not null, indexed, unique  | 
 | `password_digest`  | string  | not null  |   
 | `session_token`  | string  |  not null, indexed, unique |   
@@ -28,7 +28,7 @@
 | `column name`  | `data type`  | `details`  | 
 |---|---|---|
 | `id`  |  integer | not null, primary key  |   
-| `author_id`  |  integer | not null, indexed, foreign key  |  
+| `author_id`  |  integer | allow null, foreign key  |  
 | `name`  |  string | not null, indexed, unique: true  | 
 | `direct_message_channel`  |  boolean | includes {true, false}  |  
 | `created_at`  |datetime   | not null  |  
