@@ -28,8 +28,8 @@
 | `column name`  | `data type`  | `details`  | 
 |---|---|---|
 | `id`  |  integer | not null, primary key  |   
-| `author_id`  |  integer | allow null, foreign key  |  
-| `name`  |  string | not null, indexed, unique: true  | 
+| `author_id`  |  integer | allow null, foreign key, unique  |  
+| `name`  |  string | not null, indexed, unique  | 
 | `direct_message_channel`  |  boolean | includes {true, false}  |  
 | `created_at`  |datetime   | not null  |  
 | `updated_at`  |  datetime |  not null | 
