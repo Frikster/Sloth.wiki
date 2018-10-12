@@ -22,5 +22,5 @@ The following routes, defined in App, will render components between NavBar and 
       - `MessageComponent`
 - `/channels/new`
    - `ChannelForm`
-- `/chirps/:channelId/edit`
+- `/channels/:channelId/edit`
    - `ChannelForm`
