@@ -62,11 +62,13 @@
     users: {
       11: {
         id: 11,
-        username: "Goose",       
+        username: "Goose",
+        email: "goose@goose.com"       
       },
       25: {
         id: 25,
         username: "Frikster",
+        email: "sloth@sloth.com"
       }
     }
   },
