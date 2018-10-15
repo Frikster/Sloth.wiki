@@ -70,7 +70,27 @@
         username: "Frikster",
         email: "sloth@sloth.com"
       }
-    }
+    },
+    channel_users : {
+        byId : {
+            1 : {
+                id : 1,
+                user_id : 11,
+                channel_id : 1
+            },
+            2 : {
+                id : 2,
+                user_id : 25,
+                channel_id : 1,
+            },
+            3 : {
+                id : 3,
+                user_id : 25,
+                channel_id : 2
+            }
+        },
+        allIds : [1, 2, 3]
+​     }
   },
   ui: {
     loading: true/false
