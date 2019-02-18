@@ -1,4 +1,4 @@
-Welcome to the Evernote wiki! [Live Demo](https://frikster.github.io/)
+Welcome to the Sloth wiki! [Live Demo](https://app-academy-sloth.herokuapp.com/#/)
 
 - [Backend Routes](https://github.com/Frikster/AppAcademy_FullStack/wiki/Backend-Routes)
 - [Frontend Routes](https://github.com/Frikster/AppAcademy_FullStack/wiki/Frontend-Routes)
