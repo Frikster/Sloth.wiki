@@ -1,8 +1,6 @@
 Slack is a messaging app that brings all your communication together in one place. It offers real-time messaging, archiving and search for modern teams.
 
-Evernote is an app that keeps your notes organized. Memos are synced so they're accessible anywhere, and searchable so you always find what you need.
-
-I personally used to be a heavy Evernote user until I found Slack to be better at keeping my memos organised as input from family or those close to me are typically always somewhere in the mix. So this is Evernote, a Slack clone, that allows users to keep their notes and communication together and organised in one place. It offers real-time messaging for note-taking and collaborating with the people in your life. Basically Slack for families, couples or other close-knit social groups.
+I personally used to be a heavy Evernote user until I found Slack to be better at keeping my memos organised as input from family or those close to me are typically always somewhere in the mix. So this is Sloth, a Slack clone, that allows users to keep their notes and communication together and organised in one place. It offers real-time messaging for note-taking and collaborating with the people in your life. Basically Slack for families, couples or other close-knit social groups.
 
 This clone will depart from being a pixel-perfect clone in two details: "Direct Messages" will instead be labelled as "Private Channels." 
 
